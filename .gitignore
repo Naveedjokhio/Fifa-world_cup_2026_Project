@@ -1,0 +1,19 @@
+# dbt
+target/
+dbt_packages/
+logs/
+.user.yml
+
+# python
+__pycache__/
+*.pyc
+worldcup_raw/
+
+# env / secrets
+.env
+*.pem
+profiles.yml
+
+# os
+.DS_Store
+Thumbs.db

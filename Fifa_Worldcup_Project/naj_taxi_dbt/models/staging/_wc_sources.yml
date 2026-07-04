@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: raw_data
+    database: NAJ_TAXI_DB
+    schema: RAW_DATA
+    tables:
+      - name: WC_MATCHES
+      - name: WC_MATCHES_DETAILED
+      - name: WC_MATCH_EVENTS
+      - name: WC_MATCH_LINEUPS
+      - name: WC_MATCH_TEAM_STATS
+      - name: WC_PLAYER_STATS
+      - name: WC_REFEREES
+      - name: WC_SQUADS_AND_PLAYERS
+      - name: WC_TEAMS
+      - name: WC_TOURNAMENT_STAGES
+      - name: WC_VENUES
