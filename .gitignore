@@ -12,7 +12,6 @@ worldcup_raw/
 # env / secrets
 .env
 *.pem
-profiles.yml
 
 # os
 .DS_Store

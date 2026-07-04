@@ -1,0 +1,13 @@
+naj_taxi_dbt:
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('DBT_ACCOUNT') }}"
+      user: "{{ env_var('DBT_USER') }}"
+      password: "{{ env_var('DBT_PASSWORD') }}"
+      role: ACCOUNTADMIN
+      database: NAJ_TAXI_DB
+      warehouse: NAJ_TAXI_WH
+      schema: RAW_DATA
+      threads: 4
+  target: dev
